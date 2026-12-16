@@ -1,1 +1,1 @@
-ThermalODE: A Physics-Informed Simulator for Multi-GPU HPC Clusters
+ThermalODE: A physics-informed simulator for HPC clusters with dual-GPU NVIDIA V100 nodes
