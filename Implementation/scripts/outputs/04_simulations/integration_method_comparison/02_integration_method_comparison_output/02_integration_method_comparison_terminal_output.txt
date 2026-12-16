@@ -1,0 +1,20 @@
+======================================================================
+--- STARTING: 02_INTEGRATION_METHOD_COMPARISON ---
+======================================================================
+Input directory : C:\Users\Saket Sontakke\Documents\PROJECTS\Capstone\Implementation\data\mit-supercloud-dataset\labelled_jobs_single_gpu_csv
+Output directory: C:\Users\Saket Sontakke\Documents\PROJECTS\Capstone\Implementation\scripts\outputs\04_simulations\integration_method_comparison\02_integration_method_comparison_output
+Found 921 job trace files.
+
+
+Individual results saved to: C:\Users\Saket Sontakke\Documents\PROJECTS\Capstone\Implementation\scripts\outputs\04_simulations\integration_method_comparison\02_integration_method_comparison_output\02_integration_method_comparison_results.csv
+Summary saved to: C:\Users\Saket Sontakke\Documents\PROJECTS\Capstone\Implementation\scripts\outputs\04_simulations\integration_method_comparison\02_integration_method_comparison_output\02_integration_method_comparison_summary.json
+
+--- AGGREGATE SUMMARY ---
+Average Euler time per job : 0.905854 s
+Average RK4 time per job   : 1.124729 s
+Speed ratio (RK4 / Euler)  : 1.24x
+Average max die temp diff  : 0.064784 °C
+Average mean die temp diff : 0.064784 °C
+
+Total execution time: 0:35:38
+======================================================================

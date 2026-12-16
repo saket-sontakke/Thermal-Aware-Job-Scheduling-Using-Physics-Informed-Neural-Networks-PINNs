@@ -1,0 +1,12 @@
+{
+    "total_jobs_analyzed": 395914,
+    "cpu_only_jobs": 296570,
+    "gpu_accelerated_jobs": 99344,
+    "gpu_job_percentage": 25.092318028662792,
+    "total_cpu_core_hours": 36380779.52166667,
+    "total_gpu_hours": 1476343.9558333335,
+    "total_volta_gpu_hours": 1476305.0544444446,
+    "total_node_hours": 2722357.2244444443,
+    "mean_job_runtime_minutes": 372.46360501691447,
+    "median_job_runtime_minutes": 44.0
+}

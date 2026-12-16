@@ -1,0 +1,124 @@
+========================================================================
+--- STARTING: 03_SYNTHETIC_THERMAL_SWEEP ---
+========================================================================
+
+[*] SWEEP A -- Cooling sweep at fixed 8 nodes
+      cooling (descending): [100, 80, 60, 40, 20]
+
+[*] SWEEP B -- Node sweep
+      nodes (ascending):   [2, 4, 8, 16, 32, 64, 128, 256]
+      cooling (both):      [20, 100]
+
+[*] WORKLOAD (identical in every cell)
+      jobs per cell     : 1000
+      power per GPU     : 300.0 W  (= 600.0 W per node)
+      nominal duration  : 300.0 s
+      interarrival      : 330.0 s  (gap = 30.0 s)
+      ambient           : 30 C
+      projection        : 300.0 W / 400.0 s
+
+[*] UNIQUE CELLS TO COMPUTE: 19
+        8 nodes x 100% cooling   (1000 jobs)
+        8 nodes x  80% cooling   (1000 jobs)
+        8 nodes x  60% cooling   (1000 jobs)
+        8 nodes x  40% cooling   (1000 jobs)
+        8 nodes x  20% cooling   (1000 jobs)
+        2 nodes x  20% cooling   (1000 jobs)
+        4 nodes x  20% cooling   (1000 jobs)
+       16 nodes x  20% cooling   (1000 jobs)
+       32 nodes x  20% cooling   (1000 jobs)
+       64 nodes x  20% cooling   (1000 jobs)
+      128 nodes x  20% cooling   (1000 jobs)
+      256 nodes x  20% cooling   (1000 jobs)
+        2 nodes x 100% cooling   (1000 jobs)
+        4 nodes x 100% cooling   (1000 jobs)
+       16 nodes x 100% cooling   (1000 jobs)
+       32 nodes x 100% cooling   (1000 jobs)
+       64 nodes x 100% cooling   (1000 jobs)
+      128 nodes x 100% cooling   (1000 jobs)
+      256 nodes x 100% cooling   (1000 jobs)
+
+[*] Warming up JIT engine...
+
+[*] [8n_100c] h_base_0=3.9791 h_active_0=20.9114  jobs=1000
+
+[*] [8n_80c] h_base_0=3.1833 h_active_0=16.7291  jobs=1000
+
+[*] [8n_60c] h_base_0=2.3875 h_active_0=12.5468  jobs=1000
+
+[*] [8n_40c] h_base_0=1.5917 h_active_0=8.3646  jobs=1000
+
+[*] [8n_20c] h_base_0=0.7958 h_active_0=4.1823  jobs=1000
+
+[*] [2n_20c] h_base_0=0.7958 h_active_0=4.1823  jobs=1000
+
+[*] [4n_20c] h_base_0=0.7958 h_active_0=4.1823  jobs=1000
+
+[*] [16n_20c] h_base_0=0.7958 h_active_0=4.1823  jobs=1000
+
+[*] [32n_20c] h_base_0=0.7958 h_active_0=4.1823  jobs=1000
+
+[*] [64n_20c] h_base_0=0.7958 h_active_0=4.1823  jobs=1000
+
+[*] [128n_20c] h_base_0=0.7958 h_active_0=4.1823  jobs=1000
+
+[*] [256n_20c] h_base_0=0.7958 h_active_0=4.1823  jobs=1000
+
+[*] [2n_100c] h_base_0=3.9791 h_active_0=20.9114  jobs=1000
+
+[*] [4n_100c] h_base_0=3.9791 h_active_0=20.9114  jobs=1000
+
+[*] [16n_100c] h_base_0=3.9791 h_active_0=20.9114  jobs=1000
+
+[*] [32n_100c] h_base_0=3.9791 h_active_0=20.9114  jobs=1000
+
+[*] [64n_100c] h_base_0=3.9791 h_active_0=20.9114  jobs=1000
+
+[*] [128n_100c] h_base_0=3.9791 h_active_0=20.9114  jobs=1000
+
+[*] [256n_100c] h_base_0=3.9791 h_active_0=20.9114  jobs=1000
+
+[*] Writing output tables...
+
+====================================================================================================
+SWEEP A -- Cooling sweep (8 nodes)
+====================================================================================================
+ Cool% |  Nodes |  FCFS pk    TA pk     Δ pk |  FCFS thr   TA thr |  FCFS exec   TA exec
+----------------------------------------------------------------------------------------------------
+  100% |      8 |    69.75    62.69    -7.06 |         0        0 |     299.86    299.86
+   80% |      8 |    70.05    65.47    -4.58 |         0        0 |     299.86    299.86
+   60% |      8 |    70.52    69.68    -0.83 |         0        0 |     299.86    299.86
+   40% |      8 |    71.99    71.48    -0.50 |         0        0 |     299.86    299.86
+   20% |      8 |    87.15    80.64    -6.52 |       498        0 |     321.36    299.86
+
+====================================================================================================
+SWEEP B -- Node sweep @ 20% cooling
+====================================================================================================
+ Cool% |  Nodes |  FCFS pk    TA pk     Δ pk |  FCFS thr   TA thr |  FCFS exec   TA exec
+----------------------------------------------------------------------------------------------------
+   20% |      2 |    87.15    84.35    -2.81 |       498        0 |     321.36    299.86
+   20% |      4 |    87.15    82.85    -4.30 |       498        0 |     321.36    299.86
+   20% |      8 |    87.15    80.64    -6.52 |       498        0 |     321.36    299.86
+   20% |     16 |    87.15    77.93    -9.22 |       498        0 |     321.36    299.86
+   20% |     32 |    87.15    76.05   -11.10 |       498        0 |     321.36    299.86
+   20% |     64 |    87.15    75.10   -12.05 |       498        0 |     321.36    299.86
+   20% |    128 |    87.15    74.92   -12.23 |       498        0 |     321.36    299.86
+   20% |    256 |    87.15    74.92   -12.24 |       498        0 |     321.36    299.86
+
+====================================================================================================
+SWEEP B -- Node sweep @ 100% cooling
+====================================================================================================
+ Cool% |  Nodes |  FCFS pk    TA pk     Δ pk |  FCFS thr   TA thr |  FCFS exec   TA exec
+----------------------------------------------------------------------------------------------------
+  100% |      2 |    69.75    69.75    -0.00 |         0        0 |     299.86    299.86
+  100% |      4 |    69.75    68.36    -1.39 |         0        0 |     299.86    299.86
+  100% |      8 |    69.75    62.69    -7.06 |         0        0 |     299.86    299.86
+  100% |     16 |    69.75    60.97    -8.78 |         0        0 |     299.86    299.86
+  100% |     32 |    69.75    60.79    -8.96 |         0        0 |     299.86    299.86
+  100% |     64 |    69.75    60.78    -8.96 |         0        0 |     299.86    299.86
+  100% |    128 |    69.75    60.78    -8.96 |         0        0 |     299.86    299.86
+  100% |    256 |    69.75    60.78    -8.96 |         0        0 |     299.86    299.86
+
+[*] Sweep wall time: 6:46:29
+[*] Outputs saved to: C:\Users\Saket Sontakke\Documents\PROJECTS\Capstone\Implementation\scripts\outputs\04_simulations\03_synthetic_thermal_sweep
+[*] Log saved to    : C:\Users\Saket Sontakke\Documents\PROJECTS\Capstone\Implementation\scripts\outputs\04_simulations\03_synthetic_thermal_sweep\03_synthetic_thermal_sweep_terminal_output.txt

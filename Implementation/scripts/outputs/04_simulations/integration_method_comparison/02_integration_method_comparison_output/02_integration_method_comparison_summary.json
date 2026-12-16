@@ -1,0 +1,8 @@
+{
+    "total_files": 921,
+    "avg_euler_time_sec": 0.9058535249727342,
+    "avg_rk4_time_sec": 1.1247287695982466,
+    "speed_ratio_rk4_over_euler": 1.2416232189769316,
+    "avg_max_temp_diff_C": 0.06478430808415815,
+    "avg_mean_temp_diff_C": 0.06478430808415815
+}
