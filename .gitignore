@@ -12,3 +12,7 @@
 /info.docx
 /Synopsis
 /Mid-Sem
+
+# Generated files
+.ipynb_checkpoints/
+__pycache__/
